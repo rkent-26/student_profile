@@ -28,7 +28,7 @@ class StudentProfile extends StatelessWidget {
           'PROFILE',
           style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
         ),
-        backgroundColor: Colors.black87,
+        backgroundColor: Colors.black,
         foregroundColor: Colors.white,
         elevation: 0,
         actions: [
